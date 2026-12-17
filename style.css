@@ -1,0 +1,339 @@
+
+/* ==========================================
+   GENERAL STYLING
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f8f0ed;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #604b4b;
+    overflow-x: hidden;
+}
+
+.main-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 38px;
+    font-weight: normal;
+    color: #9b626b;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #b88b8d;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 13px;
+    color: #9b7777;
+    font-style: italic;
+}
+
+/* ==========================================
+   BOOK CONTAINER
+========================================== */
+
+.book-container {
+    width: 100%;
+    max-width: 900px;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    position: relative;
+}
+
+#book {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+
+/* ==========================================
+   BOOK PAGES
+========================================== */
+
+.page {
+    background: #fffaf7;
+    overflow: hidden;
+}
+
+.page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.nav-btn {
+    background: #b98289;
+    color: #fffaf7;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 22px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: #98636d;
+    transform: translateY(-2px);
+}
+
+#pageCounter {
+    min-width: 90px;
+    font-size: 13px;
+    color: #9b7777;
+}
+
+
+/* ==========================================
+   MUSIC PLAYER
+========================================== */
+
+.music-player {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+#musicBtn {
+    display: inline-block;
+    background: transparent;
+    color: #a66f78;
+    border: 1px solid #c99da0;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#musicBtn:hover {
+    background: #b98289;
+    color: white;
+}
+
+.music-label {
+    display: block;
+    width: 100%;
+    font-size: 11px;
+    color: #b18b8b;
+    margin: 0;
+    font-style: italic;
+    text-align: center;
+    letter-spacing: 1px;
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #b18b8b;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 900px) {
+    .book-container {
+        max-width: 95%;
+        height: 480px;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .main-container {
+        min-height: 100svh;
+        padding: 20px 5px;
+        justify-content: center;
+    }
+
+    /* Header */
+
+    .header {
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+        letter-spacing: 1px;
+    }
+
+    .subtitle {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .description {
+        font-size: 11px;
+    }
+
+    /* Book */
+
+    .book-container {
+        width: 100%;
+        max-width: 100%;
+        height: 55svh;
+        min-height: 300px;
+        max-height: 500px;
+        padding: 0;
+        margin: 0 auto;
+    }
+
+    #book {
+        width: 100%;
+        height: 100%;
+        margin: auto;
+    }
+
+    .page {
+        overflow: hidden;
+    }
+
+    .page img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Navigation */
+
+    .navigation {
+        gap: 10px;
+        margin-top: 18px;
+    }
+
+    .nav-btn {
+        padding: 9px 13px;
+        font-size: 10px;
+    }
+
+    #pageCounter {
+        min-width: 55px;
+        font-size: 11px;
+    }
+
+    /* Music */
+
+    .music-player {
+        margin-top: 18px;
+    }
+
+    #musicBtn {
+       display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .music-label {
+       display: block;
+        margin-top: 0;
+        text-align: center;
+        font-size: 12px;
+        color: #b18b8b;
+        font-style: italic;
+        letter-spacing: 1px;
+    }
+
+    /* Footer */
+
+    footer {
+        margin-top: 20px;
+        font-size: 10px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE SCREENS
+========================================== */
+
+@media screen and (max-width: 380px) {
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .book-container {
+        height: 48svh;
+        min-height: 270px;
+    }
+
+    .navigation {
+        gap: 7px;
+    }
+
+    .nav-btn {
+        padding: 8px 10px;
+        font-size: 9px;
+    }
+}
